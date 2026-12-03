@@ -1,16 +1,15 @@
-## Hi there 👋
+# Riccardo Comi
 
-<!--
-**rcomi25/rcomi25** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Electrical Engineering student at HEIA-FR | Embedded systems, FPGA/VHDL, and PCB design**
 
-Here are some ideas to get you started:
+I build hardware prototypes that bring firmware, digital logic, and electronics together. I’m looking for a short summer internship in 2027 in embedded electronics or aerospace systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected projects
+
+### [Tesla Cybertruck RC](https://github.com/rcomi25/Tesla-Cybertruck-RC)
+An RC vehicle with a Lattice MachXO2 FPGA, four brushless motors, custom PCBs, and a USB-C PD charging dock. The repository includes V1 firmware and VHDL, plus V2 control architecture and CAD.
+
+### [Tracking Lighthouse](https://github.com/rcomi25/Tracking-Lighthouse)
+An Arduino-controlled LED spotlight with ultrasonic tracking, servo positioning, and temperature-controlled cooling. The repository includes a demo, firmware, a block diagram, and a STEP model of the assembly.
+
+**Tools I use:** VHDL, C/C++, Python, Altium Designer, and Fusion 360.
