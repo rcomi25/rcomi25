@@ -2,7 +2,7 @@
 
 **Electrical Engineering student at HEIA-FR | Embedded systems, FPGA/VHDL, and PCB design**
 
-I build hardware prototypes that bring firmware, digital logic, and electronics together. I’m looking for a short summer internship in 2027 in embedded electronics or aerospace systems.
+I build hardware prototypes that bring firmware, digital logic, and electronics together.
 
 ## Selected projects
 
